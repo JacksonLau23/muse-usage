@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-16 23:58",
+  "updated_at": "2026-12-17 11:58",
   "plan": "免费档",
   "weekly": {
-    "used_pct": 0,
-    "left_pct": 100,
+    "used_pct": 15,
+    "left_pct": 85,
     "reset_at": "2026-12-23 18:03",
-    "reset_text": "12/23 周三 18:03 重置 · 还剩 7 天"
+    "reset_text": "12/23 周三 18:03 重置 · 还剩 6 天"
   },
   "extra": {
     "used_pct": 4,
     "left_pct": 96,
-    "tokens_left_text": "还剩约 290 亿 tokens",
+    "tokens_left_text": "还剩约 298 亿 tokens",
     "note": "周额度用完后自动接管"
   }
 }
