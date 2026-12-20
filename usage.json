@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-20 11:58",
-  "plan": "免费档",
-  "weekly": {
-    "used_pct": 33,
-    "left_pct": 67,
-    "reset_at": "2026-12-23 18:03",
-    "reset_text": "12/23 周三 18:03 重置 · 还剩 3 天"
-  },
-  "extra": {
-    "used_pct": 4,
-    "left_pct": 96,
-    "tokens_left_text": "还剩约 298 亿 tokens",
-    "note": "周额度用完后自动接管"
-  }
+    "extra": {
+        "left_pct": 96,
+        "note": "\u5468\u989d\u5ea6\u7528\u5b8c\u540e\u81ea\u52a8\u63a5\u7ba1",
+        "tokens_left_text": "\u8fd8\u5269\u7ea6 298 \u4ebf tokens",
+        "used_pct": 4
+    },
+    "plan": "\u514d\u8d39\u6863",
+    "updated_at": "2026-12-20 23:57",
+    "weekly": {
+        "left_pct": 65,
+        "reset_at": "2026-12-23 18:03",
+        "reset_text": "12/23 \u5468\u4e09 18:03 \u91cd\u7f6e \u00b7 \u8fd8\u5269 3 \u5929",
+        "used_pct": 35
+    }
 }
